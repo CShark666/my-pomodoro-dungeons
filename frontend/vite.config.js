@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
   server: {
     proxy: {
-      "/api": "https://localhost:5001",
+      "/api": "http://localhost:5001",
     },
   },
 });

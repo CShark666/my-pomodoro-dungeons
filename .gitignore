@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+.vscode/
+backend/app.db
+backend/app.db-shm
+backend/app.db-wal
